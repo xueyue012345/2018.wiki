@@ -1,1 +1,0 @@
-(http://www.chatking.com.tw/)
